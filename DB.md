@@ -17,7 +17,7 @@ data User = User
     }
 
 data Message =
-      TextMessage
-    | CodeMessage
-    | FormulaMessage
+      TextMessage TextMessage
+    | CodeMessage CodeMessage
+    | FormulaMessage FormulaMessage
 ```
