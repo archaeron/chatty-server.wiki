@@ -20,4 +20,5 @@ data Message =
       TextMessage TextMessage
     | CodeMessage CodeMessage
     | FormulaMessage FormulaMessage
+    | FileUpload FileUpload
 ```
